@@ -1,0 +1,18 @@
+services:
+    wx-all:
+        container_name: wx-all
+        restart: unless-stopped
+        #network_mode: bridge
+        ports:
+            - '80:8088'
+        environment:
+            - TZ=Asia/Shanghai
+        env_file:
+            - .env
+        image: 'niefy/wx-all:latest'
+        networks:
+            - alpine-mysql_default
+
+networks:
+  alpine-mysql_default:
+    external: true

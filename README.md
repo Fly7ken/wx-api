@@ -1,4 +1,11 @@
+# 补充：适配arm64架构设备
+
+需求：在树莓派4b的arm64架构上运行服务
+
+操作：Dockerfile文件中配置的jdk环境适配的是amd64架构，为适配Dockerfile-arm64架构，故根据Dockerfile编写出Dockerfile-arm64文件，并添加对应的docker-compose的容器配置文件
+
 # wx-api
+
 微信公众号管理系统，支持多公众号接入。提供公众号菜单、自动回复、公众号素材、模板消息、CMS等管理功能
 
 ### [📖使用文档](https://www.yuque.com/nifury/wx)  | [Github仓库](https://github.com/niefy/wx-api) | [码云仓库](https://gitee.com/niefy/wx-api)
